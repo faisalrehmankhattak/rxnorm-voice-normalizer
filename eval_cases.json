@@ -1,0 +1,92 @@
+[
+  {
+    "input": "leap a tour",
+    "accept": ["lipitor", "atorvastatin"],
+    "category": "asr_homophone",
+    "note": "Classic Lipitor mishearing in voice systems"
+  },
+  {
+    "input": "meta morphine",
+    "accept": ["metformin"],
+    "category": "asr_homophone",
+    "note": "Metformin commonly heard as 'meta morphine' or 'meth a morphine'"
+  },
+  {
+    "input": "lice in a pearl",
+    "accept": ["lisinopril"],
+    "category": "asr_homophone",
+    "note": "Lisinopril -- top-prescribed BP med with hard ASR pattern"
+  },
+  {
+    "input": "amox a sill in",
+    "accept": ["amoxicillin"],
+    "category": "asr_split",
+    "note": "ASR splits long names into separate tokens"
+  },
+  {
+    "input": "lipator",
+    "accept": ["lipitor", "atorvastatin"],
+    "category": "phonetic_misspell",
+    "note": "Common phonetic misspell -- RxNorm approximateTerm fails on this"
+  },
+  {
+    "input": "metroprolol",
+    "accept": ["metoprolol"],
+    "category": "phonetic_misspell",
+    "note": "Letter transposition -- very common in typed entry"
+  },
+  {
+    "input": "metformen",
+    "accept": ["metformin"],
+    "category": "phonetic_misspell",
+    "note": "End-syllable confusion"
+  },
+  {
+    "input": "omayprazol",
+    "accept": ["omeprazole"],
+    "category": "mispronunciation",
+    "note": "Phonetic spelling of how patients say it"
+  },
+  {
+    "input": "advil",
+    "accept": ["ibuprofen", "advil"],
+    "category": "brand_to_generic",
+    "note": "Common brand -- either is acceptable canonical"
+  },
+  {
+    "input": "tylenol",
+    "accept": ["acetaminophen", "tylenol"],
+    "category": "brand_to_generic",
+    "note": "Brand name patients always use"
+  },
+  {
+    "input": "zoloft",
+    "accept": ["sertraline", "zoloft"],
+    "category": "brand_to_generic",
+    "note": "Brand for sertraline"
+  },
+  {
+    "input": "ozempic",
+    "accept": ["semaglutide", "ozempic"],
+    "category": "brand_to_generic",
+    "note": "GLP-1 brand -- huge volume, brand-name dominant"
+  },
+  {
+    "input": "the blood thinner",
+    "accept": ["warfarin", "apixaban", "rivaroxaban", "heparin", "eliquis", "xarelto"],
+    "category": "vague_descriptor",
+    "note": "Patient describes class, not name -- agent should propose plausible options"
+  },
+  {
+    "input": "metformin",
+    "accept": ["metformin"],
+    "category": "control_clean",
+    "note": "Sanity control -- clean input must work"
+  },
+  {
+    "input": "Atorvastatin 20 mg",
+    "accept": ["atorvastatin"],
+    "category": "with_dosage",
+    "note": "Real prescription string with dose -- agent must strip dose"
+  }
+]
